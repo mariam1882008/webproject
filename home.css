@@ -351,5 +351,46 @@ body{
   width: 90%;
   transform:translate x(-50%);
 }
+.heropart h1{
+  font-size: 23px;
+}
+
+.heropart h2{
+  font-size: 17px ;
+  justify-content: center;
+}
+
+.herobutton {
+  left:50%;
+  top: 70%;
+  transform: translate(-50%);
+  width:85%;
+}
+
+.herobutton input{
+  width:100%;
+  height: 35px; 
+}
+
+.herobutton button{
+  height: 35px;
+  font-size: 12px;
+  padding: 0 12px;
+
+}
+
+.trending-container{
+  padding: 15px;
+}
+
+.trending-header {
+  flex-wrap: wrap;
+  gap:20px;
+}
+
+.trending-container span{
+  font-size:11px;
+}
+
 
 }
