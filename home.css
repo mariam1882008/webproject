@@ -244,7 +244,8 @@ body{
   border-radius: 10px;
 }
   
-@media(min-width: 577px)and(max-width:991px){
+@media(min-width: 577px)and
+(max-width: 991px){
   /*header*/
   .header{
     padding: 10px 20px;
@@ -392,5 +393,37 @@ body{
   font-size:11px;
 }
 
+.trending-candles{
+  justify-content: center;
+  gap: 12px;
 
+}
+
+.candle{
+  font-size: 13px;
+}
+
+.candle-info{
+  padding: 8px 5px;
+  gap: 5px;
+  alighn-items: center;
+
+}
+
+.candle-info button{
+  font-size: 11px;
+  padding: 5px ;
+
+}
+
+.add-to-cart{
+  gap: 8px;
+  padding: 5px;
+
+}
+
+.add-to-cart h4 {
+  font-size: 15px;
+
+}
 }
